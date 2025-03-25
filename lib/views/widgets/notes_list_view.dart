@@ -14,18 +14,22 @@ class NotesListView extends StatelessWidget {
       builder: (context, state) {
         List<NoteModel> notes =
             BlocProvider.of<NotesCubit>(context).notes ?? [];
-        return Padding(
-          padding: const EdgeInsets.symmetric(vertical: 16),
-          child: ListView.builder(
-              padding: EdgeInsets.zero,
-              itemCount: notes.length,
-              itemBuilder: (context, index) {
-                return Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 4),
-                  child: NoteItem(notes: notes[index]),
-                );
-              }),
-        );
+        return notes.isEmpty
+            ? const Center(
+                child:
+                    Text('No data available', style: TextStyle(fontSize: 16)))
+            : Padding(
+                padding: const EdgeInsets.symmetric(vertical: 16),
+                child: ListView.builder(
+                    padding: EdgeInsets.zero,
+                    itemCount: notes.length,
+                    itemBuilder: (context, index) {
+                      return Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        child: NoteItem(notes: notes[index]),
+                      );
+                    }),
+              );
       },
     );
   }
