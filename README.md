@@ -1,16 +1,43 @@
-# todo_app_hive
+# Todo App Hive
 
-A new Flutter project.
+A Flutter todo application focused on lightweight local persistence using Hive.
+
+## Status
+
+Public learning project.
+
+## Features
+
+- Todo/task management workflow
+- Hive local storage concept
+- Mobile-first Flutter interface
+- Simple productivity app structure
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Hive
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/todo_app_hive.git
+cd todo_app_hive
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Add task list screenshots before sharing this repository.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```md
+![Todo screen](docs/screenshots/todo.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
